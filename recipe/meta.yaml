@@ -1,6 +1,6 @@
 {% set name = "espei" %}
-{% set version = "0.9.1" %}
-{% set sha256 = "0adbc335aa1d3cf513b5684926c00d96479a77fffcef4def9cb02e965b417760" %}
+{% set version = "0.10.0" %}
+{% set sha256 = "1913fb948b1edf32b610ad14f66149c3d1bcde63433e6fab035e4cde59c93ed9" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   fn: {{ name }}-{{ version }}.tar.gz
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
