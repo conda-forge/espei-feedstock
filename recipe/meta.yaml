@@ -1,6 +1,6 @@
 {% set name = "espei" %}
-{% set version = "0.10.0" %}
-{% set sha256 = "1913fb948b1edf32b610ad14f66149c3d1bcde63433e6fab035e4cde59c93ed9" %}
+{% set version = "0.10.1" %}
+{% set sha256 = "7d09da302c92b14dacd8f71754b27dfd9c0cd1cb6a8d2e3b2396c89dffbee840" %}
 {% set python_min = "3.11" %}
 
 package:
