@@ -1,7 +1,6 @@
 {% set name = "espei" %}
-{% set version = "0.10.0" %}
-{% set sha256 = "1913fb948b1edf32b610ad14f66149c3d1bcde63433e6fab035e4cde59c93ed9" %}
-{% set python_min = "3.11" %}
+{% set version = "0.10.1" %}
+{% set sha256 = "7d09da302c92b14dacd8f71754b27dfd9c0cd1cb6a8d2e3b2396c89dffbee840" %}
 
 package:
   name: {{ name|lower }}
@@ -33,7 +32,7 @@ requirements:
     - emcee <3
     - matplotlib-base
     - numpy >=1.20
-    - pycalphad >=0.10.4
+    - pycalphad >=0.13
     - pydantic >=2.0
     - python-symengine >=0.9
     - pyyaml
